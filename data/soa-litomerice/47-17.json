@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digitalnibadatelna",
+ "portal_id": "47-17",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "47/17",
+ "parish": "Horní Jiřetín",
+ "district": "Most",
+ "places": [
+  "Horní Jiřetín"
+ ],
+ "records": {
+  "Z": "1862–1907",
+  "iZ": "1862–1907"
+ },
+ "scans": 243,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1864,
+   "months": "III",
+   "page": "fol. 6",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1882,
+   "months": "IV",
+   "page": "68",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 238,
+   "type": "iZ",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

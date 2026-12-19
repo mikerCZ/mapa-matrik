@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digitalnibadatelna",
+ "portal_id": "168-29",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "168/29",
+ "parish": "Trmice",
+ "district": "Ústí nad Labem",
+ "places": [
+  "Trmice"
+ ],
+ "records": {
+  "N": "1883–1890"
+ },
+ "scans": 288,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 259,
+   "type": "N",
+   "year": 1890,
+   "months": "I",
+   "page": "fol. 251",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

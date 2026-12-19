@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-21",
+ "signature": "Manětín 21",
+ "parish": "Manětín",
+ "district": "Plzeň-sever",
+ "places": [
+  "Manětín"
+ ],
+ "records": {
+  "N": "1847–1873",
+  "iN": "1847–1873"
+ },
+ "scans": 217,
+ "language": "němčina",
+ "order": "chronological",
+ "index": {
+  "scans": "198–199",
+  "by": "name",
+  "refers_to": "page"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1851,
+   "months": "X",
+   "page": "fol. 31",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 198,
+   "type": "iN",
+   "letters": "B",
+   "note": "rejstřík 1847–1873, snímky 198–199",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

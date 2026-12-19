@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-14",
+ "signature": "Manětín 14",
+ "parish": "Manětín",
+ "district": "Plzeň-sever",
+ "places": [
+  "Manětín"
+ ],
+ "records": {
+  "O": "1830–1870",
+  "iO": "1830–1870"
+ },
+ "scans": 96,
+ "language": "němčina",
+ "order": "chronological",
+ "index": {
+  "scans": "91–95",
+  "by": "groom",
+  "refers_to": "page"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1841,
+   "months": "II",
+   "page": "34–35",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 91,
+   "type": "iO",
+   "note": "začátek rejstříku oddaných",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

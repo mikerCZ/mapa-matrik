@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-08",
+ "signature": "Manětín 08",
+ "parish": "Manětín",
+ "district": "Plzeň-sever",
+ "places": [
+  "Manětín"
+ ],
+ "records": {
+  "N": "1799–1847",
+  "iN": "1799–1847"
+ },
+ "scans": 224,
+ "language": "němčina",
+ "order": "chronological",
+ "index": {
+  "scans": "203–216",
+  "by": "name",
+  "refers_to": "page"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1816,
+   "months": "II",
+   "page": "123",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1844,
+   "months": "III",
+   "page": "346",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1845,
+   "months": "XII",
+   "page": "378",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1846,
+   "months": "XI",
+   "page": "390",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1847,
+   "months": "I",
+   "page": "392",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 203,
+   "type": "iN",
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 210,
+   "type": "iN",
+   "letters": "H, I–J",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 211,
+   "type": "iN",
+   "letters": "K",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

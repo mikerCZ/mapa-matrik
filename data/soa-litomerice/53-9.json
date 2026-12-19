@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digitalnibadatelna",
+ "portal_id": "53-9",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "53/9",
+ "parish": "Hrob",
+ "district": "Teplice",
+ "places": [
+  "Hrob"
+ ],
+ "records": {
+  "N": "1890–1900"
+ },
+ "scans": 271,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1894,
+   "months": "IV",
+   "page": "fol. 84",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 107,
+   "type": "iN",
+   "letters": "A",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

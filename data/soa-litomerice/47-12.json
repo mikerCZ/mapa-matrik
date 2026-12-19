@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digitalnibadatelna",
+ "portal_id": "47-12",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "47/12",
+ "parish": "Horní Jiřetín",
+ "district": "Most",
+ "places": [
+  "Horní Jiřetín"
+ ],
+ "records": {
+  "N": "1847–1872",
+  "iN": "1847–1872"
+ },
+ "scans": 282,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1850,
+   "months": "V",
+   "page": "fol. 23",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 279,
+   "type": "iN",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

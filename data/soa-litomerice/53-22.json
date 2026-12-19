@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digitalnibadatelna",
+ "portal_id": "53-22",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "53/22",
+ "parish": "Hrob",
+ "district": "Teplice",
+ "places": [
+  "Hrob"
+ ],
+ "records": {
+  "O": "1907–1934"
+ },
+ "scans": 344,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 244,
+   "type": "O",
+   "year": 1924,
+   "months": "VII",
+   "page": "fol. 163",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}

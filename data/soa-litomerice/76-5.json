@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digitalnibadatelna",
+ "portal_id": "76-5",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "76/5",
+ "parish": "Košťany",
+ "district": "Teplice",
+ "places": [
+  "Košťany"
+ ],
+ "records": {
+  "O": "1899–1929"
+ },
+ "scans": 355,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1911,
+   "months": "II",
+   "page": "142",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1914,
+   "months": "VI",
+   "page": "fol. 185",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-19"
+  }
+ ]
+}
