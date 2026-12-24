@@ -1,0 +1,180 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7106ffb9-bf9b-4950-a356-38bee041ee0a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7106ffb9-bf9b-4950-a356-38bee041ee0a",
+ "signature": "2582",
+ "parish": "Světlá nad Sázavou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Světlá nad Sázavou"
+ ],
+ "place_codes": {
+  "Světlá nad Sázavou": 160512
+ },
+ "records": {
+  "iN": "1659–1826"
+ },
+ "scans": 217,
+ "points": [
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1771,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1782,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "year": 1776,
+   "year_to": 1784,
+   "letters": "B",
+   "note": "po vsích",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1791,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1660,
+   "year_to": 1703,
+   "letters": "C–Ch",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1723,
+   "letters": "C–Ch",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "year": 1723,
+   "year_to": 1740,
+   "letters": "C–Ch",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1757,
+   "letters": "C–Ch",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1758,
+   "year_to": 1773,
+   "letters": "C–Ch",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1791,
+   "year_to": 1801,
+   "letters": "Ch–Č",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "letters": "F",
+   "note": "konec písmene",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 47,
+   "type": "iN",
+   "year": 1659,
+   "year_to": 1695,
+   "letters": "J",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1750,
+   "year_to": 1782,
+   "letters": "J",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 65,
+   "type": "iN",
+   "year": 1788,
+   "year_to": 1806,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 71,
+   "type": "iN",
+   "year": 1659,
+   "year_to": 1663,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 78,
+   "type": "iN",
+   "year": 1728,
+   "year_to": 1736,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 84,
+   "type": "iN",
+   "year": 1775,
+   "year_to": 1784,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 99,
+   "type": "iN",
+   "year": 1687,
+   "year_to": 1703,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 104,
+   "type": "iN",
+   "year": 1768,
+   "year_to": 1784,
+   "letters": "M",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

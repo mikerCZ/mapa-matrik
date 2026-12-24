@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3b84e7fb-fc70-47c4-afd1-90938767fb4b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3b84e7fb-fc70-47c4-afd1-90938767fb4b",
+ "signature": "128-4",
+ "parish": "Písečná",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Písečná"
+ ],
+ "place_codes": {
+  "Písečná": 120677
+ },
+ "records": {
+  "N": "1760–1785",
+  "O": "1760–1785",
+  "Z": "1760–1785"
+ },
+ "scans": 295,
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1760,
+   "page": "2–3",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1784,
+   "page": "237",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 153,
+   "type": "iN",
+   "letters": "A",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 154,
+   "type": "iN",
+   "letters": "B–D",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1783,
+   "page": "86",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1785,
+   "page": "92",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

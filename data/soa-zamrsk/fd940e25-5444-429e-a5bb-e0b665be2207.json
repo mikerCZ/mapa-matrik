@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fd940e25-5444-429e-a5bb-e0b665be2207",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fd940e25-5444-429e-a5bb-e0b665be2207",
+ "signature": "2439",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky"
+ ],
+ "place_codes": {
+  "Štoky": 164054
+ },
+ "records": {
+  "N": "1800–1835"
+ },
+ "scans": 15,
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1804,
+   "page": "2–3",
+   "note": "do dubna 1804",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1806,
+   "page": "4–5",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1830,
+   "year_to": 1833,
+   "page": "18–19",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1835,
+   "page": "22–23",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

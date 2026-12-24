@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10989",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10989",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/10989/{scan}",
+ "signature": "Pertoltice 02",
+ "parish": "Pertoltice",
+ "district": "Kutná Hora",
+ "places": [
+  "Pertoltice",
+  "Budčice"
+ ],
+ "place_codes": {
+  "Pertoltice": 119482,
+  "Budčice": 183342
+ },
+ "records": {
+  "N": "1765–1790"
+ },
+ "scans": 189,
+ "points": [
+  {
+   "scan": 125,
+   "type": "N",
+   "page": "274–275",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "314–315",
+   "place": "Budčice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1788,
+   "page": "316–317",
+   "place": "Budčice",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

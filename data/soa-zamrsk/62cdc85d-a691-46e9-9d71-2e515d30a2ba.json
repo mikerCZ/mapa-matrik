@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "62cdc85d-a691-46e9-9d71-2e515d30a2ba",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/62cdc85d-a691-46e9-9d71-2e515d30a2ba",
+ "signature": "83-18",
+ "parish": "Letohrad",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Letohrad"
+ ],
+ "place_codes": {
+  "Letohrad": 80667
+ },
+ "records": {
+  "N": "1784–1831"
+ },
+ "scans": 111,
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "page": "8–9",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "page": "12–13",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1791,
+   "page": "18–19",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

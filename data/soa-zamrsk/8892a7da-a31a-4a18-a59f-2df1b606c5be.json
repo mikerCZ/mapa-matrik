@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8892a7da-a31a-4a18-a59f-2df1b606c5be",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8892a7da-a31a-4a18-a59f-2df1b606c5be",
+ "signature": "83-1",
+ "parish": "Lukavice",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Lukavice"
+ ],
+ "place_codes": {
+  "Lukavice": 88862
+ },
+ "records": {
+  "N": "1646–1671",
+  "O": "1646–1671",
+  "Z": "1646–1671"
+ },
+ "scans": 114,
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1649,
+   "year_to": 1650,
+   "page": "16–17",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1659,
+   "page": "62–63",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1660,
+   "page": "66–67",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

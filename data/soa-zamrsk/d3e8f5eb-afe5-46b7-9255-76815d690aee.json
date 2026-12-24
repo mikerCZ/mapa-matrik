@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d3e8f5eb-afe5-46b7-9255-76815d690aee",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d3e8f5eb-afe5-46b7-9255-76815d690aee",
+ "signature": "2396",
+ "parish": "Lučice",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Lučice",
+  "Dobrá Voda",
+  "Malčín",
+  "Veselý Žďár"
+ ],
+ "place_codes": {
+  "Lučice": 88285,
+  "Malčín": 90433,
+  "Veselý Žďár": 180963
+ },
+ "records": {
+  "O": "1787–1823"
+ },
+ "scans": 34,
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1811,
+   "place": "Lučice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1822,
+   "year_to": 1823,
+   "place": "Lučice",
+   "note": "konec oddílu",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1800,
+   "place": "Dobrá Voda",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1804,
+   "place": "Dobrá Voda",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1804,
+   "year_to": 1808,
+   "place": "Dobrá Voda",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1822,
+   "place": "Dobrá Voda",
+   "note": "kniha píše Hutě",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1788,
+   "place": "Malčín",
+   "note": "vpravo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1804,
+   "place": "Malčín",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1807,
+   "place": "Veselý Žďár",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "71369ac0-7e70-4cab-a3b2-653cc7c8a3d6",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/71369ac0-7e70-4cab-a3b2-653cc7c8a3d6",
+ "signature": "128-8094",
+ "parish": "Písečná",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Písečná"
+ ],
+ "place_codes": {
+  "Písečná": 120677
+ },
+ "records": {
+  "iN": "1716–1759",
+  "iO": "1716–1759",
+  "iZ": "1716–1759"
+ },
+ "scans": 83,
+ "points": [
+  {
+   "scan": 3,
+   "type": "iN",
+   "letters": "A",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1716,
+   "year_to": 1731,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1755,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "year": 1756,
+   "year_to": 1759,
+   "letters": "B",
+   "note": "dál Ch/Č",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1751,
+   "year_to": 1759,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1720,
+   "year_to": 1730,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1730,
+   "year_to": 1739,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 48,
+   "type": "iO",
+   "year": 1718,
+   "year_to": 1758,
+   "letters": "B",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

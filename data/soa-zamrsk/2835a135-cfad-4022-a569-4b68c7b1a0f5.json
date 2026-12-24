@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2835a135-cfad-4022-a569-4b68c7b1a0f5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2835a135-cfad-4022-a569-4b68c7b1a0f5",
+ "signature": "587",
+ "parish": "Habry",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Habry"
+ ],
+ "place_codes": {
+  "Habry": 36471
+ },
+ "records": {
+  "iN": "1756–1801"
+ },
+ "scans": 76,
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "year": 1785,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 5,
+   "type": "iN",
+   "year": 1788,
+   "year_to": 1794,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1757,
+   "year_to": 1758,
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1761,
+   "year_to": 1770,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "letters": "J",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1758,
+   "letters": "K",
+   "note": "od tohoto roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1769,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1801,
+   "letters": "N",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1758,
+   "letters": "P",
+   "note": "od tohoto roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1771,
+   "letters": "P",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

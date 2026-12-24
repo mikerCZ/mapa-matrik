@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7350",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7350",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/7350/{scan}",
+ "signature": "Křivsoudov 03",
+ "parish": "Křivsoudov",
+ "district": "Benešov",
+ "places": [
+  "Křivsoudov"
+ ],
+ "place_codes": {
+  "Křivsoudov": 76414
+ },
+ "records": {
+  "N": "1752–1777",
+  "O": "1752–1777",
+  "Z": "1752–1777"
+ },
+ "scans": 520,
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1756,
+   "page": "fol. 50",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1760,
+   "page": "fol. 79",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 213,
+   "type": "iN",
+   "year": 1732,
+   "year_to": 1737,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 214,
+   "type": "iN",
+   "year": 1738,
+   "year_to": 1741,
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 221,
+   "type": "iN",
+   "year": 1718,
+   "letters": "N–P",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 222,
+   "type": "iN",
+   "year": 1728,
+   "year_to": 1751,
+   "letters": "P",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 254,
+   "type": "iN",
+   "letters": "P",
+   "note": "rejstřík k rokům 1752–1784",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 260,
+   "type": "iN",
+   "letters": "S",
+   "note": "konec písmene",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 302,
+   "type": "O",
+   "year": 1757,
+   "page": "fol. 19",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 310,
+   "type": "O",
+   "year": 1759,
+   "page": "fol. 27",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 343,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "page": "fol. 60",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 351,
+   "type": "iO",
+   "letters": "H–K",
+   "note": "rejstřík k rokům 1718–1777",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 354,
+   "type": "iO",
+   "letters": "N–R",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 368,
+   "type": "iO",
+   "letters": "M",
+   "note": "seznam příjmení",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 371,
+   "type": "iO",
+   "letters": "P",
+   "note": "seznam příjmení",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 465,
+   "type": "Z",
+   "year": 1771,
+   "page": "fol. 86",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 500,
+   "type": "iZ",
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 505,
+   "type": "iZ",
+   "letters": "P",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11570",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11570",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11570/{scan}",
+ "signature": "Sázava 13",
+ "parish": "Sázava",
+ "district": "Benešov",
+ "places": [
+  "Sázava",
+  "Samopše"
+ ],
+ "place_codes": {
+  "Sázava": 146196
+ },
+ "records": {
+  "O": "1872–1920"
+ },
+ "scans": 373,
+ "points": [
+  {
+   "scan": 319,
+   "type": "O",
+   "year": 1874,
+   "place": "Samopše",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 325,
+   "type": "O",
+   "year": 1900,
+   "place": "Samopše",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

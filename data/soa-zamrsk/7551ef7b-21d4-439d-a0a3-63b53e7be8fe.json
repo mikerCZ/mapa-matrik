@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7551ef7b-21d4-439d-a0a3-63b53e7be8fe",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7551ef7b-21d4-439d-a0a3-63b53e7be8fe",
+ "signature": "2614",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky"
+ ],
+ "place_codes": {
+  "Štoky": 164054
+ },
+ "records": {
+  "N": "1601–1720",
+  "O": "1601–1720",
+  "Z": "1601–1720"
+ },
+ "scans": 170,
+ "points": [
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1637,
+   "year_to": 1645,
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1651,
+   "note": "na snímku i rok 1664",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1652,
+   "year_to": 1654,
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1693,
+   "months": "II",
+   "note": "začátek oddílu",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1708,
+   "months": "I",
+   "note": "konec oddílu, vlevo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1690,
+   "note": "začátek oddílu, vpravo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1709,
+   "year_to": 1710,
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1718,
+   "months": "VI",
+   "note": "konec oddílu, vlevo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1719,
+   "months": "II",
+   "note": "začátek oddílu, vpravo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1720,
+   "months": "XI",
+   "note": "konec oddílu",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1720,
+   "months": "VI–XII",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1720,
+   "months": "III–VI",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1718,
+   "months": "VII",
+   "note": "začátek oddílu",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1720,
+   "months": "II",
+   "note": "konec oddílu, vlevo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1710,
+   "months": "XI",
+   "note": "začátek oddílu",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1712,
+   "note": "na snímku i 2/1715",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1717,
+   "months": "I",
+   "note": "konec oddílu",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

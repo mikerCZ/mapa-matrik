@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10911",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10911",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/10911/{scan}",
+ "signature": "Tuchlovice 12",
+ "parish": "Tuchlovice",
+ "district": "Kladno",
+ "places": [
+  "Tuchlovice"
+ ],
+ "place_codes": {
+  "Tuchlovice": 171310
+ },
+ "records": {
+  "O": "1787–1826"
+ },
+ "scans": 84,
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "VIII–II",
+   "page": "8",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "II–XI",
+   "page": "9",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1808,
+   "months": "XI–I",
+   "page": "13",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1808,
+   "months": "I",
+   "page": "14",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kynsperk-nad-ohri-044",
+ "url": "https://www.portafontium.eu/register/soap-pn/kynsperk-nad-ohri-044",
+ "signature": "Kynšperk nad Ohří 044",
+ "parish": "Kynšperk nad Ohří",
+ "district": "Sokolov",
+ "places": [
+  "Kynšperk nad Ohří"
+ ],
+ "place_codes": {
+  "Kynšperk nad Ohří": 78620
+ },
+ "records": {
+  "Z": "1845–1862"
+ },
+ "scans": 258,
+ "points": [
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1854,
+   "months": "III–IV",
+   "page": "fol. 81",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1854,
+   "months": "IV",
+   "page": "fol. 82",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 249,
+   "type": "iZ",
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 251,
+   "type": "iZ",
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 252,
+   "type": "iZ",
+   "letters": "N–R",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

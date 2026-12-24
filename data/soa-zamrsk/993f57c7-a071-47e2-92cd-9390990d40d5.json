@@ -1,0 +1,214 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "993f57c7-a071-47e2-92cd-9390990d40d5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/993f57c7-a071-47e2-92cd-9390990d40d5",
+ "signature": "83-34",
+ "parish": "Letohrad",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Letohrad"
+ ],
+ "place_codes": {
+  "Letohrad": 80667
+ },
+ "records": {
+  "iN": "1641–1784"
+ },
+ "scans": 116,
+ "points": [
+  {
+   "scan": 7,
+   "type": "iN",
+   "year": 1646,
+   "year_to": 1671,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "year": 1646,
+   "year_to": 1683,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1683,
+   "year_to": 1698,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "year": 1698,
+   "year_to": 1723,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1723,
+   "year_to": 1740,
+   "letters": "B",
+   "note": "i dodatky 1699–1702",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1641,
+   "year_to": 1665,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1658,
+   "year_to": 1671,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1670,
+   "year_to": 1682,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1642,
+   "year_to": 1667,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1740,
+   "year_to": 1752,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 87,
+   "type": "iN",
+   "year": 1681,
+   "year_to": 1688,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 88,
+   "type": "iN",
+   "year": 1688,
+   "year_to": 1694,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 89,
+   "type": "iN",
+   "year": 1694,
+   "year_to": 1704,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 90,
+   "type": "iN",
+   "year": 1704,
+   "year_to": 1715,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 91,
+   "type": "iN",
+   "year": 1715,
+   "year_to": 1726,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 92,
+   "type": "iN",
+   "year": 1699,
+   "year_to": 1702,
+   "letters": "S",
+   "note": "i léta 1726–1730",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 106,
+   "type": "iN",
+   "year": 1641,
+   "year_to": 1671,
+   "letters": "V–W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 107,
+   "type": "iN",
+   "year": 1653,
+   "year_to": 1676,
+   "letters": "W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 108,
+   "type": "iN",
+   "year": 1676,
+   "year_to": 1690,
+   "letters": "W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 109,
+   "type": "iN",
+   "year": 1690,
+   "year_to": 1705,
+   "letters": "W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 110,
+   "type": "iN",
+   "year": 1705,
+   "year_to": 1725,
+   "letters": "W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "year": 1736,
+   "year_to": 1754,
+   "letters": "W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 113,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1773,
+   "letters": "W",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8fb62352-35ca-4cca-9ca4-d227b9f78f85",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8fb62352-35ca-4cca-9ca4-d227b9f78f85",
+ "signature": "5358",
+ "parish": "Habry",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Habry"
+ ],
+ "place_codes": {
+  "Habry": 36471
+ },
+ "records": {
+  "iO": "1720–1801"
+ },
+ "scans": 38,
+ "points": [
+  {
+   "scan": 3,
+   "type": "iO",
+   "year": 1724,
+   "year_to": 1735,
+   "letters": "A–B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 4,
+   "type": "iO",
+   "year": 1735,
+   "year_to": 1783,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1783,
+   "year_to": 1801,
+   "letters": "B",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

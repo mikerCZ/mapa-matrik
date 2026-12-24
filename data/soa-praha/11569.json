@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11569",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11569",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11569/{scan}",
+ "signature": "Sázava 12",
+ "parish": "Sázava",
+ "district": "Benešov",
+ "places": [
+  "Sázava"
+ ],
+ "place_codes": {
+  "Sázava": 146196
+ },
+ "records": {
+  "iN": "1841–1889"
+ },
+ "scans": 60,
+ "points": [
+  {
+   "scan": 11,
+   "type": "iN",
+   "year": 1841,
+   "year_to": 1863,
+   "letters": "D",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

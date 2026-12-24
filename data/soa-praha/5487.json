@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5487",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5487",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/5487/{scan}",
+ "signature": "Horní Mokropsy 02",
+ "parish": "Horní Mokropsy",
+ "district": "Praha-západ",
+ "places": [
+  "Horní Mokropsy",
+  "Dolní Mokropsy"
+ ],
+ "records": {
+  "N": "1814–1821",
+  "O": "1814–1821",
+  "Z": "1814–1821"
+ },
+ "scans": 55,
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1814,
+   "place": "Horní Mokropsy",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1814,
+   "place": "Horní Mokropsy",
+   "note": "vpravo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1821,
+   "place": "Horní Mokropsy",
+   "note": "konec oddílu, vlevo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1814,
+   "place": "Dolní Mokropsy",
+   "note": "začátek oddílu, vpravo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 50,
+   "note": "židovské zápisy",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

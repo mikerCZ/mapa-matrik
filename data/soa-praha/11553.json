@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11553",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11553",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11553/{scan}",
+ "signature": "Sázava 04",
+ "parish": "Sázava",
+ "district": "Benešov",
+ "places": [
+  "Sázava",
+  "Samopše"
+ ],
+ "place_codes": {
+  "Sázava": 146196
+ },
+ "records": {
+  "N": "1841–1856"
+ },
+ "scans": 474,
+ "points": [
+  {
+   "scan": 415,
+   "type": "N",
+   "year": 1851,
+   "place": "Samopše",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 416,
+   "type": "N",
+   "year": 1851,
+   "year_to": 1852,
+   "place": "Samopše",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12437",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12437",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12437/{scan}",
+ "signature": "Starý Knín 06",
+ "parish": "Starý Knín",
+ "district": "Příbram",
+ "places": [
+  "Starý Knín"
+ ],
+ "records": {
+  "N": "1754–1770"
+ },
+ "scans": 102,
+ "points": [
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1766,
+   "months": "IX–X",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "X–I",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1767,
+   "months": "I–IV",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1767,
+   "months": "IV–IX",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XI–II",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1762,
+   "note": "nemanželské děti",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

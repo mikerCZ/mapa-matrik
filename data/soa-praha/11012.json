@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11012",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11012",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11012/{scan}",
+ "signature": "Pertoltice 10",
+ "parish": "Pertoltice",
+ "district": "Kutná Hora",
+ "places": [
+  "Pertoltice",
+  "Ostrov",
+  "Slavošov"
+ ],
+ "place_codes": {
+  "Pertoltice": 119482,
+  "Ostrov": 115738,
+  "Slavošov": 150428
+ },
+ "records": {
+  "O": "1833–1856"
+ },
+ "scans": 166,
+ "points": [
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1855,
+   "year_to": 1856,
+   "page": "236–237",
+   "place": "Ostrov",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1850,
+   "page": "266–267",
+   "place": "Slavošov",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 141,
+   "type": "iO",
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 142,
+   "type": "iO",
+   "letters": "C",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 144,
+   "type": "iO",
+   "letters": "D",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 155,
+   "type": "iO",
+   "letters": "O",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

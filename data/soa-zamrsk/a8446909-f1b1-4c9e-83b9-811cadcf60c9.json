@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a8446909-f1b1-4c9e-83b9-811cadcf60c9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a8446909-f1b1-4c9e-83b9-811cadcf60c9",
+ "signature": "2875",
+ "parish": "Lučice",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Lučice"
+ ],
+ "place_codes": {
+  "Lučice": 88285
+ },
+ "records": {
+  "iN": "1787–1881"
+ },
+ "scans": 94,
+ "points": [
+  {
+   "scan": 33,
+   "type": "iN",
+   "letters": "K",
+   "note": "po vsích: Žďár 1803–1811, Volešnice 1788–1806",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1787,
+   "year_to": 1806,
+   "place": "Lučice",
+   "letters": "K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "letters": "K",
+   "note": "po vsích do 1811, od 1812 po letech",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1823,
+   "year_to": 1829,
+   "letters": "K",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

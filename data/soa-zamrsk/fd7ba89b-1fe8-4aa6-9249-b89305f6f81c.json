@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fd7ba89b-1fe8-4aa6-9249-b89305f6f81c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fd7ba89b-1fe8-4aa6-9249-b89305f6f81c",
+ "signature": "2455",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky"
+ ],
+ "place_codes": {
+  "Štoky": 164054
+ },
+ "records": {
+  "iN": "1784–1835"
+ },
+ "scans": 70,
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1798,
+   "year_to": 1825,
+   "letters": "G",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 23,
+   "type": "iN",
+   "year": 1797,
+   "year_to": 1807,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1815,
+   "year_to": 1821,
+   "letters": "H",
+   "note": "vpravo začíná J",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1791,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1792,
+   "year_to": 1801,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1829,
+   "year_to": 1835,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "letters": "U–V",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

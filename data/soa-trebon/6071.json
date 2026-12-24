@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6071",
+ "url": "https://digi.ceskearchivy.cz/6071",
+ "signature": "Nový Rychnov 11",
+ "parish": "Nový Rychnov",
+ "district": "Pelhřimov",
+ "places": [
+  "Nový Rychnov"
+ ],
+ "place_codes": {
+  "Nový Rychnov": 107883
+ },
+ "records": {
+  "N": "1785–1815",
+  "O": "1785–1815",
+  "Z": "1785–1815"
+ },
+ "scans": 41,
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1810,
+   "year_to": 1815,
+   "page": "8–9",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "page": "8–9",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1799,
+   "page": "8–9",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1802,
+   "page": "10–11",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "letters": "G–K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "letters": "S–Z",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

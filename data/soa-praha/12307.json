@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12307",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12307",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12307/{scan}",
+ "signature": "Soutice 18",
+ "parish": "Soutice",
+ "district": "Benešov",
+ "places": [
+  "Soutice"
+ ],
+ "place_codes": {
+  "Soutice": 152579
+ },
+ "records": {
+  "iN": "1800–1843",
+  "iO": "1800–1843",
+  "iZ": "1800–1843"
+ },
+ "scans": 65,
+ "points": [
+  {
+   "scan": 18,
+   "year": 1800,
+   "year_to": 1833,
+   "letters": "J",
+   "note": "rejstřík; písmeno i jako G",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 34,
+   "year": 1834,
+   "year_to": 1840,
+   "letters": "K",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 41,
+   "year": 1800,
+   "year_to": 1814,
+   "letters": "N",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 42,
+   "year": 1816,
+   "year_to": 1842,
+   "letters": "N",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

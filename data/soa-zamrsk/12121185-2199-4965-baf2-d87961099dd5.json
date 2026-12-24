@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "12121185-2199-4965-baf2-d87961099dd5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/12121185-2199-4965-baf2-d87961099dd5",
+ "signature": "2334",
+ "parish": "Havlíčkův Brod",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Havlíčkův Brod"
+ ],
+ "place_codes": {
+  "Havlíčkův Brod": 409472
+ },
+ "records": {
+  "iO": "1667–1908"
+ },
+ "scans": 97,
+ "points": [
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1756,
+   "year_to": 1799,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 31,
+   "type": "iO",
+   "year": 1801,
+   "year_to": 1846,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1846,
+   "year_to": 1886,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "year": 1777,
+   "year_to": 1833,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 56,
+   "type": "iO",
+   "year": 1834,
+   "year_to": 1880,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 57,
+   "type": "iO",
+   "year": 1881,
+   "year_to": 1908,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 60,
+   "type": "iO",
+   "year": 1821,
+   "year_to": 1880,
+   "letters": "N",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "year": 1881,
+   "year_to": 1908,
+   "letters": "N",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

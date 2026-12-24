@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2bbbaa2d-209f-4584-baae-f6c8f68de51a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2bbbaa2d-209f-4584-baae-f6c8f68de51a",
+ "signature": "2353",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Krásná Hora"
+ ],
+ "place_codes": {
+  "Krásná Hora": 73482
+ },
+ "records": {
+  "iN": "1784–1836"
+ },
+ "scans": 57,
+ "points": [
+  {
+   "scan": 52,
+   "type": "iN",
+   "letters": "T–U",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1801,
+   "letters": "V–W",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

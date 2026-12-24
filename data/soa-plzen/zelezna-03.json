@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zelezna-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/zelezna-03",
+ "signature": "Železná 03",
+ "parish": "Železná",
+ "district": "Domažlice",
+ "places": [
+  "Železná"
+ ],
+ "place_codes": {
+  "Železná": 151173
+ },
+ "records": {
+  "N": "1765–1783",
+  "O": "1765–1783",
+  "Z": "1765–1783"
+ },
+ "scans": 177,
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1774,
+   "page": "68–69",
+   "note": "konec roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1775,
+   "page": "70–71",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1776,
+   "page": "78–79",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "page": "80–81",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 76,
+   "type": "iN",
+   "letters": "K–N",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 77,
+   "type": "iN",
+   "letters": "L–S",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

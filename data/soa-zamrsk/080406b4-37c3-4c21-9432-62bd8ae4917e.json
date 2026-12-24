@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "080406b4-37c3-4c21-9432-62bd8ae4917e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/080406b4-37c3-4c21-9432-62bd8ae4917e",
+ "signature": "2432",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky"
+ ],
+ "place_codes": {
+  "Štoky": 164054
+ },
+ "records": {
+  "N": "1678–1720"
+ },
+ "scans": 173,
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1702,
+   "months": "XI",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1704,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1705,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1706,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1707,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1708,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1709,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1711,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1712,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1712,
+   "months": "IV–V",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1713,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1714,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1715,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1716,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1717,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1718,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1719,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1720,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1720,
+   "months": "VIII–XII",
+   "note": "konec knihy",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

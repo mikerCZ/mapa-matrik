@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c326700f-09b2-47f1-a168-b8c84afba1a8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c326700f-09b2-47f1-a168-b8c84afba1a8",
+ "signature": "2583",
+ "parish": "Světlá nad Sázavou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Světlá nad Sázavou"
+ ],
+ "place_codes": {
+  "Světlá nad Sázavou": 160512
+ },
+ "records": {
+  "iO": "1659–1836"
+ },
+ "scans": 61,
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1660,
+   "year_to": 1711,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 6,
+   "type": "iO",
+   "year": 1713,
+   "year_to": 1779,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 7,
+   "type": "iO",
+   "year": 1779,
+   "year_to": 1818,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1818,
+   "year_to": 1836,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1660,
+   "year_to": 1729,
+   "letters": "C–Ch",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1729,
+   "year_to": 1797,
+   "letters": "C–Ch",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "letters": "D",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "year": 1788,
+   "year_to": 1836,
+   "letters": "F",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1699,
+   "year_to": 1763,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "letters": "L",
+   "note": "konec písmene",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "year": 1659,
+   "year_to": 1700,
+   "letters": "M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1701,
+   "year_to": 1781,
+   "letters": "M",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

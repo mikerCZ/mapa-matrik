@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e729ac7f-21c2-4b28-933d-da70399c7bed",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e729ac7f-21c2-4b28-933d-da70399c7bed",
+ "signature": "128-1",
+ "parish": "Písečná",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Písečná"
+ ],
+ "place_codes": {
+  "Písečná": 120677
+ },
+ "records": {
+  "N": "1677–1693",
+  "O": "1677–1693",
+  "Z": "1677–1693"
+ },
+ "scans": 44,
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1679,
+   "page": "1",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1679,
+   "year_to": 1682,
+   "page": "2–3",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "letters": "E–M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 16,
+   "type": "iO",
+   "letters": "N–W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "letters": "Z",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "letters": "A–B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "letters": "G–K",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 21,
+   "type": "iN",
+   "letters": "P–S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "letters": "T–W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "page": "66–67",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1687,
+   "page": "72–73",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1690,
+   "year_to": 1693,
+   "page": "82–83",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

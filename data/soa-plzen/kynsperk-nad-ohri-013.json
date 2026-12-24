@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kynsperk-nad-ohri-013",
+ "url": "https://www.portafontium.eu/register/soap-pn/kynsperk-nad-ohri-013",
+ "signature": "Kynšperk nad Ohří 013",
+ "parish": "Kynšperk nad Ohří",
+ "district": "Sokolov",
+ "places": [
+  "Kynšperk nad Ohří"
+ ],
+ "place_codes": {
+  "Kynšperk nad Ohří": 78620
+ },
+ "records": {
+  "N": "1789–1808"
+ },
+ "scans": 133,
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1789,
+   "months": "IX",
+   "page": "4–5",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1790,
+   "page": "10–11",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1796,
+   "page": "74–75",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1797,
+   "page": "87",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1797,
+   "page": "96–97",
+   "note": "konec roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 122,
+   "type": "iN",
+   "letters": "H–J",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 123,
+   "type": "iN",
+   "letters": "K–M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 124,
+   "type": "iN",
+   "letters": "N–Q",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ff879a48-82d7-45ce-ac4e-1755779c1fbe",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ff879a48-82d7-45ce-ac4e-1755779c1fbe",
+ "signature": "2433",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky"
+ ],
+ "place_codes": {
+  "Štoky": 164054
+ },
+ "records": {
+  "N": "1721–1766",
+  "O": "1721–1766",
+  "Z": "1721–1766"
+ },
+ "scans": 458,
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "page": "138–139",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1736,
+   "page": "144–145",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1741,
+   "page": "184–185",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1743,
+   "page": "208–209",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1744,
+   "page": "214–215",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1729,
+   "page": "32–33",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "page": "62–63",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1742,
+   "page": "78–79",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1749,
+   "page": "102–103",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 318,
+   "type": "O",
+   "year": 1758,
+   "page": "138–139",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 328,
+   "type": "O",
+   "year": 1761,
+   "page": "158–159",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 419,
+   "type": "Z",
+   "year": 1758,
+   "page": "162–163",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 421,
+   "type": "Z",
+   "year": 1758,
+   "page": "166–167",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

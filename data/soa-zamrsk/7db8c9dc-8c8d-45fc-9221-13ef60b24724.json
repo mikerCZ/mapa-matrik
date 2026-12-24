@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7db8c9dc-8c8d-45fc-9221-13ef60b24724",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7db8c9dc-8c8d-45fc-9221-13ef60b24724",
+ "signature": "128-2",
+ "parish": "Písečná",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Písečná"
+ ],
+ "place_codes": {
+  "Písečná": 120677
+ },
+ "records": {
+  "N": "1693–1715",
+  "O": "1693–1715",
+  "Z": "1693–1715"
+ },
+ "scans": 99,
+ "points": [
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1709,
+   "year_to": 1712,
+   "page": "116–117",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1712,
+   "year_to": 1714,
+   "page": "118–119",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1714,
+   "year_to": 1715,
+   "page": "120–121",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 68,
+   "letters": "A",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 69,
+   "letters": "B–C",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 78,
+   "letters": "R–S",
+   "note": "rejstřík",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 79,
+   "letters": "S–U",
+   "note": "rejstřík; nejdřív T, U, pak pokračování S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1693,
+   "note": "začátek oddílu",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1709,
+   "year_to": 1710,
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "74c98f2f-fe49-4b3b-a515-5b52fa891cbc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/74c98f2f-fe49-4b3b-a515-5b52fa891cbc",
+ "signature": "83-9",
+ "parish": "Letohrad",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Letohrad"
+ ],
+ "place_codes": {
+  "Letohrad": 80667
+ },
+ "records": {
+  "N": "1641–1671",
+  "O": "1641–1671",
+  "Z": "1641–1671"
+ },
+ "scans": 121,
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1647,
+   "page": "14–15",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1648,
+   "year_to": 1649,
+   "page": "16–17",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1649,
+   "page": "18–19",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1652,
+   "page": "38–39",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1658,
+   "page": "80–81",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1662,
+   "page": "104–105",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1665,
+   "page": "122–123",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1669,
+   "page": "148–149",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1660,
+   "year_to": 1661,
+   "page": "167",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1666,
+   "year_to": 1667,
+   "page": "178–179",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1656,
+   "year_to": 1657,
+   "page": "190–191",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1652,
+   "year_to": 1659,
+   "page": "198–199",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1663,
+   "year_to": 1664,
+   "page": "210–211",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1670,
+   "year_to": 1671,
+   "page": "228–229",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

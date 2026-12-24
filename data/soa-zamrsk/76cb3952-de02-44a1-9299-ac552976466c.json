@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "76cb3952-de02-44a1-9299-ac552976466c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/76cb3952-de02-44a1-9299-ac552976466c",
+ "signature": "2352",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Krásná Hora"
+ ],
+ "place_codes": {
+  "Krásná Hora": 73482
+ },
+ "records": {
+  "iN": "1745–1784",
+  "iO": "1745–1784",
+  "iZ": "1745–1784"
+ },
+ "scans": 67,
+ "points": [
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1759,
+   "year_to": 1774,
+   "letters": "S",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "year": 1762,
+   "year_to": 1784,
+   "letters": "W",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 36,
+   "type": "iN",
+   "letters": "Z–Ž",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "note": "nemanželské děti, dál oddaní",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

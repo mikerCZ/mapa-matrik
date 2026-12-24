@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5491",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5491",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/5491/{scan}",
+ "signature": "Horní Mokropsy 06",
+ "parish": "Horní Mokropsy",
+ "district": "Praha-západ",
+ "places": [
+  "Horní Mokropsy",
+  "Všenory"
+ ],
+ "place_codes": {
+  "Všenory": 187275
+ },
+ "records": {
+  "O": "1795–1814"
+ },
+ "scans": 43,
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1799,
+   "months": "IX",
+   "place": "Horní Mokropsy",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1804,
+   "place": "Horní Mokropsy",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1809,
+   "place": "Horní Mokropsy",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1813,
+   "place": "Horní Mokropsy",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1810,
+   "place": "Všenory",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

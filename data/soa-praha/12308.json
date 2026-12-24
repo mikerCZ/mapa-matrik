@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12308",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12308",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12308/{scan}",
+ "signature": "Soutice 17",
+ "parish": "Soutice",
+ "district": "Benešov",
+ "places": [
+  "Soutice"
+ ],
+ "place_codes": {
+  "Soutice": 152579
+ },
+ "records": {
+  "iN": "1771–1799",
+  "iO": "1771–1799",
+  "iZ": "1761–1799"
+ },
+ "scans": 76,
+ "points": [
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1799,
+   "letters": "L",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 44,
+   "type": "iO",
+   "letters": "F–G",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 48,
+   "type": "iO",
+   "letters": "P",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

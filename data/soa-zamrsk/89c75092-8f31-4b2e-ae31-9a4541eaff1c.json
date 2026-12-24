@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "89c75092-8f31-4b2e-ae31-9a4541eaff1c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/89c75092-8f31-4b2e-ae31-9a4541eaff1c",
+ "signature": "2443",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky"
+ ],
+ "place_codes": {
+  "Štoky": 164054
+ },
+ "records": {
+  "O": "1784–1837"
+ },
+ "scans": 52,
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1792,
+   "page": "8–9",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "77a7c0d1-296e-4f38-a9cc-047e92369c6c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/77a7c0d1-296e-4f38-a9cc-047e92369c6c",
+ "signature": "2350",
+ "parish": "Krásná Hora",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Krásná Hora",
+  "Bezděkov",
+  "Bratroňov",
+  "Březinka"
+ ],
+ "place_codes": {
+  "Krásná Hora": 73482,
+  "Bratroňov": 73440,
+  "Březinka": 123412
+ },
+ "records": {
+  "Z": "1791–1836"
+ },
+ "scans": 357,
+ "points": [
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1808,
+   "page": "42",
+   "place": "Bezděkov",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1835,
+   "page": "66",
+   "place": "Bratroňov",
+   "note": "vložená strana",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1797,
+   "page": "66",
+   "place": "Březinka",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1808,
+   "page": "69",
+   "place": "Březinka",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

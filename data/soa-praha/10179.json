@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10179",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10179",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/10179/{scan}",
+ "signature": "Pertoltice 22",
+ "parish": "Pertoltice",
+ "district": "Kutná Hora",
+ "places": [
+  "Pertoltice"
+ ],
+ "place_codes": {
+  "Pertoltice": 119482
+ },
+ "records": {
+  "O": "1799–1832"
+ },
+ "scans": 103,
+ "points": [
+  {
+   "scan": 90,
+   "type": "iO",
+   "letters": "A–B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 91,
+   "type": "iO",
+   "letters": "C–D",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 95,
+   "type": "iO",
+   "letters": "K–M",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 97,
+   "type": "iO",
+   "letters": "P",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

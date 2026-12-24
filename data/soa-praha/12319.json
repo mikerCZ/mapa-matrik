@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12319",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12319",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12319/{scan}",
+ "signature": "Soutice 05",
+ "parish": "Soutice",
+ "district": "Benešov",
+ "places": [
+  "Soutice",
+  "Rýzmburk"
+ ],
+ "place_codes": {
+  "Soutice": 152579,
+  "Rýzmburk": 49298
+ },
+ "records": {
+  "N": "1805–1820"
+ },
+ "scans": 51,
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1817,
+   "page": "98–99",
+   "place": "Rýzmburk",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1820,
+   "page": "100",
+   "place": "Rýzmburk",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

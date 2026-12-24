@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9885",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9885",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/9885/{scan}",
+ "signature": "Železná 16",
+ "parish": "Železná",
+ "district": "Beroun",
+ "places": [
+  "Železná"
+ ],
+ "place_codes": {
+  "Železná": 196045
+ },
+ "records": {
+  "N": "1809–1839",
+  "O": "1809–1848",
+  "Z": "1809–1848"
+ },
+ "scans": 208,
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1830,
+   "year_to": 1831,
+   "page": "36",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1838,
+   "page": "52",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1839,
+   "page": "54",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "XI–V",
+   "page": "56",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1842,
+   "months": "I–II",
+   "page": "60",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7496",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7496",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/7496/{scan}",
+ "signature": "Vrané nad Vltavou 01",
+ "parish": "Vrané nad Vltavou",
+ "district": "Praha-západ",
+ "places": [
+  "Vrané nad Vltavou",
+  "Skochovice"
+ ],
+ "place_codes": {
+  "Vrané nad Vltavou": 185311
+ },
+ "records": {
+  "N": "1787–1806"
+ },
+ "scans": 71,
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1787,
+   "months": "VII",
+   "place": "Skochovice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1788,
+   "months": "XI",
+   "place": "Skochovice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1791,
+   "months": "XI",
+   "place": "Skochovice",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

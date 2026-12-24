@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10180",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10180",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/10180/{scan}",
+ "signature": "Pertoltice 23",
+ "parish": "Pertoltice",
+ "district": "Kutná Hora",
+ "places": [
+  "Pertoltice"
+ ],
+ "place_codes": {
+  "Pertoltice": 119482
+ },
+ "records": {
+  "iZ": "1836–1883"
+ },
+ "scans": 53,
+ "points": [
+  {
+   "scan": 3,
+   "type": "iZ",
+   "year": 1836,
+   "year_to": 1848,
+   "letters": "B",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 4,
+   "type": "iZ",
+   "year": 1848,
+   "year_to": 1866,
+   "letters": "B",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

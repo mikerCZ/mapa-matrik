@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5321",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5321",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/5321/{scan}",
+ "signature": "Družec 40",
+ "parish": "Družec",
+ "district": "Kladno",
+ "places": [
+  "Družec"
+ ],
+ "place_codes": {
+  "Družec": 32719
+ },
+ "records": {
+  "iN": "1664–1885"
+ },
+ "scans": 135,
+ "points": [
+  {
+   "scan": 21,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1865,
+   "letters": "D",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 22,
+   "type": "iN",
+   "letters": "D–E",
+   "note": "konec D, začátek E",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

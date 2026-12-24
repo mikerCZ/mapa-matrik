@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d37511b0-ea6c-4c33-bf6d-04bb1a5e050f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d37511b0-ea6c-4c33-bf6d-04bb1a5e050f",
+ "signature": "2392",
+ "parish": "Lučice",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Lučice"
+ ],
+ "place_codes": {
+  "Lučice": 88285
+ },
+ "records": {
+  "N": "1779–1783",
+  "O": "1779–1783",
+  "Z": "1779–1783"
+ },
+ "scans": 31,
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1779,
+   "months": "I",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1781,
+   "months": "V–XI",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1783,
+   "months": "XI",
+   "note": "konec oddílu",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1779,
+   "months": "X",
+   "note": "začátek oddílu, vpravo",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

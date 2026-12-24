@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "59fc8ac0-6db5-4eac-a5b0-f7b40d311936",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/59fc8ac0-6db5-4eac-a5b0-f7b40d311936",
+ "signature": "2434",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky"
+ ],
+ "place_codes": {
+  "Štoky": 164054
+ },
+ "records": {
+  "N": "1766–1777",
+  "O": "1766–1777",
+  "Z": "1766–1777"
+ },
+ "scans": 166,
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1766,
+   "months": "IX–XI",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "XI–I",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1768,
+   "months": "I–III",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XII–I",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1772,
+   "months": "II–IV",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

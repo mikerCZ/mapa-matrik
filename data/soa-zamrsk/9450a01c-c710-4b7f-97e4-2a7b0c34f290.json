@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9450a01c-c710-4b7f-97e4-2a7b0c34f290",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9450a01c-c710-4b7f-97e4-2a7b0c34f290",
+ "signature": "2810",
+ "parish": "Havlíčkův Brod",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Havlíčkův Brod"
+ ],
+ "place_codes": {
+  "Havlíčkův Brod": 409472
+ },
+ "records": {
+  "iN": "1777–1845"
+ },
+ "scans": 111,
+ "points": [
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1777,
+   "letters": "F",
+   "note": "od tohoto roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "year": 1782,
+   "year_to": 1792,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1792,
+   "year_to": 1800,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1813,
+   "year_to": 1827,
+   "letters": "H",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1827,
+   "year_to": 1840,
+   "letters": "H",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12443",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12443",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12443/{scan}",
+ "signature": "Starý Knín 30",
+ "parish": "Starý Knín",
+ "district": "Příbram",
+ "places": [
+  "Starý Knín"
+ ],
+ "records": {
+  "Z": "1701–1770"
+ },
+ "scans": 137,
+ "points": [
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XI–II",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1769,
+   "months": "II–IV",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1769,
+   "months": "IV–IX",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "IX–I",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

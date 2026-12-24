@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9920",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9920",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/9920/{scan}",
+ "signature": "Železná 51",
+ "parish": "Železná",
+ "district": "Beroun",
+ "places": [
+  "Železná"
+ ],
+ "place_codes": {
+  "Železná": 196045
+ },
+ "records": {
+  "iO": "1850–1893",
+  "iZ": "1848–1870"
+ },
+ "scans": 67,
+ "points": [
+  {
+   "scan": 7,
+   "type": "iO",
+   "letters": "D",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "letters": "F",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "letters": "H",
+   "note": "konec písmene",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

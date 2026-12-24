@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11017",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11017",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11017/{scan}",
+ "signature": "Pertoltice 15",
+ "parish": "Pertoltice",
+ "district": "Kutná Hora",
+ "places": [
+  "Pertoltice"
+ ],
+ "place_codes": {
+  "Pertoltice": 119482
+ },
+ "records": {
+  "N": "1695–1745"
+ },
+ "scans": 218,
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1728,
+   "months": "VII–VIII",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1729,
+   "note": "začátek roku",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1729,
+   "months": "VII–XII",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1730,
+   "months": "III–VII",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1730,
+   "months": "VII–XI",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

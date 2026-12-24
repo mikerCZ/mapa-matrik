@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7355",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7355",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/7355/{scan}",
+ "signature": "Křivsoudov 08",
+ "parish": "Křivsoudov",
+ "district": "Benešov",
+ "places": [
+  "Křivsoudov",
+  "Keblov"
+ ],
+ "place_codes": {
+  "Křivsoudov": 76414,
+  "Keblov": 64700
+ },
+ "records": {
+  "O": "1778–1784"
+ },
+ "scans": 22,
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1781,
+   "page": "38",
+   "place": "Keblov",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1784,
+   "page": "41",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

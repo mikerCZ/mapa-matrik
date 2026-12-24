@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13320",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13320",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/13320/{scan}",
+ "signature": "Unhošť 04",
+ "parish": "Unhošť",
+ "district": "Kladno",
+ "places": [
+  "Unhošť"
+ ],
+ "place_codes": {
+  "Unhošť": 174491
+ },
+ "records": {
+  "N": "1768–1784"
+ },
+ "scans": 132,
+ "points": [
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1776,
+   "months": "IV–VI",
+   "page": "fol. 34 vpravo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1776,
+   "months": "VIII–XI",
+   "page": "fol. 34v vlevo",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 125,
+   "type": "iN",
+   "letters": "K–L",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

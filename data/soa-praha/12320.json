@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12320",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12320",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12320/{scan}",
+ "signature": "Soutice 04",
+ "parish": "Soutice",
+ "district": "Benešov",
+ "places": [
+  "Soutice",
+  "Hulice",
+  "Kalná",
+  "Rýzmburk"
+ ],
+ "place_codes": {
+  "Soutice": 152579,
+  "Hulice": 49280,
+  "Kalná": 152561,
+  "Rýzmburk": 49298
+ },
+ "records": {
+  "N": "1784–1816"
+ },
+ "scans": 190,
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "page": "42",
+   "place": "Soutice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1793,
+   "page": "7",
+   "place": "Hulice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1795,
+   "page": "10",
+   "place": "Hulice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1796,
+   "page": "11",
+   "place": "Hulice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "page": "12",
+   "place": "Hulice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1799,
+   "page": "17",
+   "place": "Hulice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1811,
+   "page": "32",
+   "place": "Hulice",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1793,
+   "page": "2",
+   "place": "Kalná",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1798,
+   "page": "3",
+   "place": "Rýzmburk",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "page": "6",
+   "place": "Rýzmburk",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

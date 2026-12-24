@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11561",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11561",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/11561/{scan}",
+ "signature": "Sázava 07",
+ "parish": "Sázava",
+ "district": "Benešov",
+ "places": [
+  "Sázava",
+  "Samopše",
+  "Vlkančice"
+ ],
+ "place_codes": {
+  "Sázava": 146196
+ },
+ "records": {
+  "O": "1841–1871"
+ },
+ "scans": 221,
+ "points": [
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1841,
+   "place": "Samopše",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1846,
+   "place": "Samopše",
+   "by": "mikerCZ"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1844,
+   "place": "Vlkančice",
+   "by": "mikerCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mikerCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}
